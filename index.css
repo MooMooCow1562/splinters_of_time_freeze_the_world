@@ -1,0 +1,32 @@
+
+body{
+    display: grid;
+    justify-content: center;
+    animation:bodyRecolor 2.5s infinite;
+    animation-direction: alternate;
+}
+@keyframes bodyRecolor {
+    from{background-color: lightblue;}
+    to{background-color: lightcyan;}
+}
+div{
+    border-radius: 50px;
+    display: grid;
+    align-content: center;
+    justify-content: center;
+    height: 97.5vh;
+    width: 50vw;
+    animation:divRecolor 2.5s infinite;
+    animation-direction: alternate;
+}
+@keyframes divRecolor {
+    from{background-color: lightcyan;}
+    to{background-color: lightblue;}}
+button{
+    width: 33%;
+    border-radius: 25px;
+    background-color: #1b1b1b;
+    justify-self: center;
+    color: lightcyan;
+    font-size: 2vw;
+}
