@@ -4,21 +4,13 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="e70628ad-7ce3-44be-814f-e6c511d2b711" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/splinters_of_time_freeze_the_world.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/READ_ME.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/images/bitingSorrow.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/images/brokenTIme.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/images/timeSorrow.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/index.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/package.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/story.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/story.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/textcontent/memories.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/textcontent/story" afterDir="false" />
+    <list default="true" id="e70628ad-7ce3-44be-814f-e6c511d2b711" name="Changes" comment="uh">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/javascript/story.js" beforeDir="false" afterPath="$PROJECT_DIR$/javascript/story.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/story.html" beforeDir="false" afterPath="$PROJECT_DIR$/story.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/textcontent/memories.txt" beforeDir="false" afterPath="$PROJECT_DIR$/textcontent/memories.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/textcontent/story" beforeDir="false" afterPath="$PROJECT_DIR$/textcontent/story.txt" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -44,26 +36,26 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "DefaultHtmlFileTemplate": "HTML File",
-    "JavaScript Debug.index.html.executor": "Run",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "Node.js.index.js.executor": "Run",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "git-widget-placeholder": "master",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_interpreter_path": "C:/Users/hunta5768/AppData/Roaming/JetBrains/WebStorm2025.2/node/versions/22.21.0/node",
-    "nodejs_package_manager_path": "npm",
-    "settings.editor.selected.configurable": "editor.preferences.inline.completion",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ASKED_SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
+    &quot;JavaScript Debug.index.html.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Node.js.index.js.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_interpreter_path&quot;: &quot;C:/Users/hunta5768/AppData/Roaming/JetBrains/WebStorm2025.2/node/versions/22.21.0/node&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;vcs.Git&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
       <recent name="C:\Users\hunta5768\WebstormProjects\splinters_of_time_freeze_the_world\javascript" />
@@ -96,11 +88,52 @@
       <option name="presentableId" value="Default" />
       <updated>1761614416137</updated>
       <workItem from="1761614417917" duration="16494000" />
-      <workItem from="1761674407927" duration="14873000" />
+      <workItem from="1761674407927" duration="18534000" />
+      <workItem from="1761755878707" duration="3000" />
+      <workItem from="1761766139338" duration="632000" />
+      <workItem from="1761776687801" duration="832000" />
+      <workItem from="1762206739939" duration="380000" />
+      <workItem from="1762224944552" duration="2248000" />
+      <workItem from="1762230585683" duration="11325000" />
+      <workItem from="1762302888968" duration="3402000" />
+      <workItem from="1762387675201" duration="6565000" />
     </task>
+    <task id="LOCAL-00001" summary="a lot of stuff has happened">
+      <option name="closed" value="true" />
+      <created>1761697830708</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1761697830708</updated>
+    </task>
+    <task id="LOCAL-00002" summary="uh">
+      <option name="closed" value="true" />
+      <created>1761697848426</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1761697848426</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="a lot of stuff has happened" />
+    <MESSAGE value="uh" />
+    <option name="LAST_COMMIT_MESSAGE" value="uh" />
   </component>
 </project>
