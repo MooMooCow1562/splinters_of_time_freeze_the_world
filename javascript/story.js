@@ -1,13 +1,13 @@
 let showSword = false, imgSrc, imgAlt, remembering = false, /*currentInterval,*/ storyLocal = 0
 // noinspection GrazieInspection
 let story = [
-    "loser]You have finally arrived at the doorway leading to the inner sanctuary of this base of the splinters of time.<br>" +
+    "1-5]You have finally arrived at the doorway leading to the inner sanctuary of this base of the splinters of time.<br>" +
     "Biting Sorrow's hilt lays coldly in your hands.<br>" +
     "Just one final task awaits you.", //2
     "Proceed]The door falls to but a single strike.<br>" +
     "It seems Biting Sorrow has grown stronger still since you slew what claimed to be imagination itself.<br>" +
     "After the doorway crumbles, you step into an esoteric space that seems to have a vast array of...<br>" +
-    "You can only describe it as 'time' experiements.<br>" +
+    "You can only describe it as <i>'time'</i> experiements.<br>" +
     "Various objects float in the air across from your location, going through rapid aging and de-aging.<br>" +
     "You see not the deity that you came to slay.", "", "", //3
     "It may as well have taken you half of an age to finally reach this place you find yourself at now.<br>" +
@@ -20,15 +20,15 @@ let story = [
     "This was indeed something none of the others managed to do.<br>" +
     "But he still lost.<br>" +
     "He claimed to fight for a better cause, and yet his blood spilled the same as any other.", //4
-    "",
-    "Call time out.]You have grown tired of the games of Time.<br>" +
+    "6-10",
+    "Call time out.]∑You have grown tired of the games of Time.<br>" +
     "Your voice rings out, for the first time in a long while- for who needs to speak to whom they are slaying?<br>" +
     "<h2>\"I HAVE COME FOR YOU, TIME, SHOW YOURSELF!\"</h2>" +
     "It's only mere moments before you find yourself face to face with that...<br>" +
-    "That ∑<i>thing</i> that masquarades as a man, it wears a suit, and it's face is that of every clock you've ever seen, and more.<br>" +
+    "That <i>thing</i> that masquarades as a man, it wears a suit, and it's face is that of every clock you've ever seen, and more.<br>" +
     "He stares in your direction.",//5
-    "Proceed]You step forward, further into the room of which Time claims as his own<br>" +
-    "∑He manifests to your left, staring towards the experiments.<br>" +
+    "Proceed]∑You step forward, further into the room of which Time claims as his own<br>" +
+    "He manifests to your left, staring towards the experiments.<br>" +
     "<b>\"Fascinating, isn't it?\"</b><br>" +
     "<b>\"The things that I can do with just a small flow of chronitons.\"</b><br>" +
     "<b>\"Why, I could even make that sword you wield unwravel into the original concepts it's composed of.\"</b>",//6
@@ -39,19 +39,19 @@ let story = [
     "It doesn't change the fact you still miss him.<br><br>" +
     "Your heart aches.<br><br>" +
     "When you finish here, none shall ever feel that kind of loss ever again.",//7
-    "",
+    "11-15",
     "", "", "",
     "",
-    "",
+    "16-20",
     "", "", "",
     "",
-    "",
+    "21-25",
     "", "", "",
     "",
-    "",
+    "26-30",
     "", "", "",
     "",
-    "",
+    "31-35",
     "Hesitate]You hesitate, your mind lingering on a memory of your father, but Biting Sorrow's will drives you act.<br>" +
     "You bring your sword forth, bearing it in the face of your final enemy, time itself.<br>" +
     "You strike, slashing with Biting Sorrow, who's frozen sheen clears to the color of glass-<br>" +
@@ -64,8 +64,13 @@ let story = [
     "Biting Sorrow's blue hues return, and frost creeps across his face❄.<br>" +
     "He asks you with his final words, \"Are you finally happy?\""//9
     , "",
-    "",
-    "",
+    "Seeing Time in front of you has dredged up a memory from your battle with 'imagination'...<br>" +
+    "It was the hardest of your foes, and it... toyed with you.<br>" +
+    "You lost against it several times, it played with you for it's own amusement until it finally gave in-<br>" +
+    "-Into the chilling embrace of Biting Sorrow.<br>" +
+    "It claimed it was too late to stop you now, so it wanted to have a little fun before it went.<br><br>" +
+    "That encounter was quite odd, wasn't it?",
+    "36-40",
     "\"What?\"]You hesitate despite your better judgement, the question lingering in the air after you asked it.<br>" +
     "Unfortunately, this lapse in concentration on your behalf, and the... \"shock\" from Biting Sorrow reacting to the statement-<br>" +
     "-Has given Time enough time to freeze you in your tracks.<br>" +
@@ -84,8 +89,44 @@ let story = [
     "having been reinforced with the power of the splinters and changed to affect time.<br>" +
     "Biting Sorrow's blue hues return, and frost creeps across his ❄face.<br>" +
     "He says with his final words, \"So that's how it is, is it?\"",//11
+    "Seeing time reminds you of the perfect flame, that utterly destructive thing that was left behind.<br>" +
+    "It was left behind by the 'builders', as those splinters had said.<br>" +
+    "You feel like that race of perfection seekers never considered how their creations might affect the worlds below.<br>" +
+    "<br>That angered you to no end before you came here.",//12
+    "41-45",
+    "", "", "",
     "",
+    "46-50",
+    "", "", "",
     "",
+    "51-55",
+    "", "", "",
+    "",
+    "56-60",
+    "", "", "",
+    "",
+    "61-65",
+    "", "", "",
+    "",
+    "66-70",
+    "", "", "",
+    "",
+    "70-75",
+    "", "", "",
+    "",
+    "76-80",
+    "", "", "",
+    "",
+    "81-85",
+    "", "", "",
+    "",
+    "86-90",
+    "", "", "",
+    "",
+    "91-95",
+    "", "", "",
+    "",
+    "96-100",
     "", "", "",
     "",
     "",
@@ -117,40 +158,7 @@ let story = [
     "",
     "",
     "", "", "",
-    "",
-    "",
-    "", "", "",
-    "",
-    "",
-    "", "", "",
-    "",
-    "",
-    "", "", "",
-    "",
-    "",
-    "", "", "",
-    "",
-    "",
-    "", "", "",
-    "",
-    "",
-    "", "", "",
-    "",
-    "",
-    "", "", "",
-    "",
-    "",
-    "", "", "",
-    "",
-    "",
-    "", "", "",
-    "",
-    "",
-    "", "", "",
-    "",
-    "",
-    "", "", "",
-    "",
+    "honestly shouldn't have used a heap for this but :shrug:",
     "",
     "", "", "",
     "",
