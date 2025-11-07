@@ -69,7 +69,7 @@ let story = [
     "You lost against it several times, it played with you for it's own amusement until it finally gave in-<br>" +
     "-Into the chilling embrace of Biting Sorrow.<br>" +
     "It claimed it was too late to stop you now, so it wanted to have a little fun before it went.<br><br>" +
-    "That encounter was quite odd, wasn't it?",
+    "That encounter was quite odd, wasn't it?",//10
     "36-40",
     "\"What?\"]You hesitate despite your better judgement, the question lingering in the air after you asked it.<br>" +
     "Unfortunately, this lapse in concentration on your behalf, and the... \"shock\" from Biting Sorrow reacting to the statement-<br>" +
@@ -80,7 +80,7 @@ let story = [
     "He looks somber? Sad? No... he's tired.<br>" +
     "\"As much as I would have loved to lay down and let you finish the job, I couldn't this time.\"<br>" +
     "\"Next time... and I know there will be a next time, don't hesitate, you Sorrowful one,\"<br>" +
-    "\"If you really want to end things properly.\"",//10
+    "\"If you really want to end things properly.\"",//11
     "",
     "End Him Now!]With your better judgement, you decide to not listen to him ramble.<br>" +
     "You leap towards him and close the distance, brandishing Biting Sorrow as you finally attack your final obstacle.<br>" +
@@ -88,11 +88,11 @@ let story = [
     "Biting Sorrow's serrated blade caves partway through the front of time's face,<br>" +
     "having been reinforced with the power of the splinters and changed to affect time.<br>" +
     "Biting Sorrow's blue hues return, and frost creeps across his ❄face.<br>" +
-    "He says with his final words, \"So that's how it is, is it?\"",//11
+    "He says with his final words, \"So that's how it is, is it?\"",//12
     "Seeing time reminds you of the perfect flame, that utterly destructive thing that was left behind.<br>" +
     "It was left behind by the 'builders', as those splinters had said.<br>" +
     "You feel like that race of perfection seekers never considered how their creations might affect the worlds below.<br>" +
-    "<br>That angered you to no end before you came here.",//12
+    "<br>That angered you to no end before you came here.",//13
     "41-45",
     "", "", "",
     "",

@@ -4,8 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="e70628ad-7ce3-44be-814f-e6c511d2b711" name="Changes" comment="even moar moast changes">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    <list default="true" id="e70628ad-7ce3-44be-814f-e6c511d2b711" name="Changes" comment="minor changes">
       <change beforePath="$PROJECT_DIR$/javascript/story.js" beforeDir="false" afterPath="$PROJECT_DIR$/javascript/story.js" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -94,7 +93,7 @@
       <workItem from="1762302888968" duration="3402000" />
       <workItem from="1762387675201" duration="13961000" />
       <workItem from="1762531727626" duration="1579000" />
-      <workItem from="1762536146719" duration="6680000" />
+      <workItem from="1762536146719" duration="7425000" />
     </task>
     <task id="LOCAL-00001" summary="a lot of stuff has happened">
       <option name="closed" value="true" />
@@ -128,7 +127,15 @@
       <option name="project" value="LOCAL" />
       <updated>1762542723407</updated>
     </task>
-    <option name="localTasksCounter" value="5" />
+    <task id="LOCAL-00005" summary="minor changes">
+      <option name="closed" value="true" />
+      <created>1762544540217</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1762544540217</updated>
+    </task>
+    <option name="localTasksCounter" value="6" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -150,6 +157,7 @@
     <MESSAGE value="uh" />
     <MESSAGE value="moast changes" />
     <MESSAGE value="even moar moast changes" />
-    <option name="LAST_COMMIT_MESSAGE" value="even moar moast changes" />
+    <MESSAGE value="minor changes" />
+    <option name="LAST_COMMIT_MESSAGE" value="minor changes" />
   </component>
 </project>
