@@ -4,13 +4,14 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="e70628ad-7ce3-44be-814f-e6c511d2b711" name="Changes" comment="uh">
+    <list default="true" id="e70628ad-7ce3-44be-814f-e6c511d2b711" name="Changes" comment="moast changes">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/javascript/story.js" beforeDir="false" afterPath="$PROJECT_DIR$/javascript/story.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/story.css" beforeDir="false" afterPath="$PROJECT_DIR$/story.css" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/story.html" beforeDir="false" afterPath="$PROJECT_DIR$/story.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/textcontent/memories.txt" beforeDir="false" afterPath="$PROJECT_DIR$/textcontent/memories.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/textcontent/story" beforeDir="false" afterPath="$PROJECT_DIR$/textcontent/story.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/textcontent/memories.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/textcontent/story.txt" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -96,7 +97,9 @@
       <workItem from="1762224944552" duration="2248000" />
       <workItem from="1762230585683" duration="11325000" />
       <workItem from="1762302888968" duration="3402000" />
-      <workItem from="1762387675201" duration="6565000" />
+      <workItem from="1762387675201" duration="13961000" />
+      <workItem from="1762531727626" duration="1579000" />
+      <workItem from="1762536146719" duration="4945000" />
     </task>
     <task id="LOCAL-00001" summary="a lot of stuff has happened">
       <option name="closed" value="true" />
@@ -114,7 +117,15 @@
       <option name="project" value="LOCAL" />
       <updated>1761697848426</updated>
     </task>
-    <option name="localTasksCounter" value="3" />
+    <task id="LOCAL-00003" summary="moast changes">
+      <option name="closed" value="true" />
+      <created>1762401148056</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1762401148056</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -134,6 +145,7 @@
   <component name="VcsManagerConfiguration">
     <MESSAGE value="a lot of stuff has happened" />
     <MESSAGE value="uh" />
-    <option name="LAST_COMMIT_MESSAGE" value="uh" />
+    <MESSAGE value="moast changes" />
+    <option name="LAST_COMMIT_MESSAGE" value="moast changes" />
   </component>
 </project>
